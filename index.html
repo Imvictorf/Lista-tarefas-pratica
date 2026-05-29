@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do-List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>
+                Minhas Tarefas
+            </h1>
+        </header>
+
+        <section aria-label="Adicionar Tarefa">
+            <label for="nova-tarefa">Nova Tarefa:</label>
+             <div>
+                <input type="text" id="nova-tarefa" placeholder="ex:estudar JavaScript" autocomplete="off">
+                <button type="button" id="btn-adicionar">Adicionar</button>
+             </div>
+        </section>
+        <section aria-label="Lista de Tarefas">
+            <ul id="lista-tarefas"> </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
