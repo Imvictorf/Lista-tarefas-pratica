@@ -32,3 +32,9 @@ function criarItem(texto) {
 
     return li;
 }
+
+botao.addEventListener('click', adicionarTarefa);
+
+input.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') AdicionarTarefa();
+});
