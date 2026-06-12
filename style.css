@@ -31,5 +31,8 @@ section {
     margin-bottom: 24px;
 }
 
-
+li.concluida span {
+    text-decoration: line-through;
+    color: #aaa;
+}
 
